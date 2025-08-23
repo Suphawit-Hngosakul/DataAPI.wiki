@@ -65,6 +65,7 @@ DataAPI จึงถูกสร้างขึ้นเพื่อแก้ไ
 ## Success Criteria
 ### Operational Excellence
 * มี Logging & Monitoring เช่น API logs, Error logs
+* อีกข้อนึงเอาไรดีว้าาาา
 ### Security
 * เข้ารหัสข้อมูลทั้งขณะพักและระหว่างส่ง
 * ไม่มีผู้ใช้ที่มีสิทธิ์เกินความจำเป็น
