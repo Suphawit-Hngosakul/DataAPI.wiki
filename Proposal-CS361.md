@@ -19,9 +19,12 @@ DataAPI จึงถูกสร้างขึ้นเพื่อแก้ไ
 
 ## Assumption & Constraints
 Assumption & Constraints:
+
 Assumption:
+
 A-01 Creditใช้งาน : มี credit $50 -> ไม่มีข้อจำกัดด้านค่าใช้จ่ายใน Project
 impact ถ้าหมดcredit: ต้องมี plan คุมcost
+
 A-02 เส้นทาง API Gateway ใช้กับ "ไฟล์เล็ก/metadata" : จะให้ผ่านเฉพาะ JSON เล็ก ๆ ไม่รอบรับไฟล์ใหญ่
 
 เหตุผล: API Gateway มี payload limit 10 MB และ integration timeout default ที่ 29 s (ขยายเวลาได้หากมีเงื่อนไข) เพราะฉะนั้นจึงไม่เหมาะกับอัปโหลดไฟล์ใหญ่โดยตรง
@@ -32,8 +35,11 @@ A-04 การส่งไฟล์ซ้ำหากไฟล์หล่นห
 impact: เสี่ยงไฟล์ซ้ำ / หน่วงเวลา
 
 Constraints:
+
 C-01 แยก Control plane / Data plane
+
 API Gateway = Control plane เท่านั้นรับ JSON metadata และ น้อยหรือเท่ากับ 10 MB
+
 Data plane = Direct-to-S3: อัปโหลดไฟล์ทุกชนิด/เกิน 5-10 MB ต้องใช้ S3 pre-signed URL + Multipart Upload (รอบรับ pause/resume, ส่งเฉพาะพาร์ตที่พังซ้ำได้)
 
 C-02 เพดานขนาดไฟล์ของระบบ รับสูงสุด 1TB/file
