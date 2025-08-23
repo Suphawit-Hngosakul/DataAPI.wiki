@@ -35,9 +35,13 @@ https://drive.google.com/drive/folders/16hReCf-G9NB0tAwM1YiPDjxJkNROdYJF
 
 # 5V Snapshot Analysis
 **Volume**	จะต้องมีการเก็บไฟล์เสียงซึ่งมีขนาดใหญ่กว่าไฟล์ text ทั่วไป
+
 **Velocity**  	ข้อมูลมีการส่งเข้ามาเรื่อย ๆ จาก อุปกรณ์ IoT
+
 **Variety**      	มีProjectที่จะเข้าร่วมอย่างน้อย 4 Project(ณ ตอนนี้)ซึ่งแต่ละProjectมีวิธีการเก็บข้อมูลไม่เหมือนกัน บางProjectใช้ Google sheet บางProjectใช้ excel หรือมี database ของตัวเอง
+
 **Veracity**  	ต้องมี data validation เช่น ตรวจสอบว่าไฟล์เสียงไม่เสีย, metadata มี field สำคัญครบ
+
 **Value**         นักวิจัยสามารถใช้ข้อมูลที่รวมศูนย์ไปทำ งานวิจัยเชิงวิทยาศาสตร์, การอนุรักษ์ป่า, การวิเคราะห์สิ่งแวดล้อม, AI/ML ด้านเสียง
 
 # Initial Planning
