@@ -64,3 +64,19 @@ DataAPI จึงถูกสร้างขึ้นเพื่อแก้ไ
 
 ## Success Criteria
 ### Operational Excellence
+* มี Logging & Monitoring เช่น API logs, Error logs
+### Security
+* เข้ารหัสข้อมูลทั้งขณะพักและระหว่างส่ง
+* ไม่มีผู้ใช้ที่มีสิทธิ์เกินความจำเป็น
+### Reliability
+* Uptime ≥ 99%
+* ระบบสามารถ Recover จาก Failure ภายใน ≤ 5 นาที
+### Performance Efficiency
+* Query ข้อมูลจากหมวดหมู่เสียง ≤ 3 วินาที
+* API Response Time เฉลี่ย ≤ 1 วินาที สำหรับ Query มาตรฐาน
+### Cost Optimization
+* ใช้ Auto Scaling เพื่อลด Cost ช่วงโหลดต่ำ
+* มีการรายงานต้นทุนรายเดือนแบบอัตโนมัติ
+### Sustainability
+* รองรับการเพิ่มแหล่งข้อมูลใหม่โดยไม่ต้องแก้สถาปัตยกรรมหลัก
+* ใช้ Serverless (เช่น AWS Lambda) หรือ Containerization แทนการใช้ VM ขนาดใหญ่
