@@ -1,9 +1,9 @@
-Problem Statement
+# Problem Statement
 
 ในปัจจุบัน ข้อมูลงานวิจัยต่าง ๆ ของมหาวิทยาลัยหลายโครงการถูกจัดเก็บแบบกระจัดกระจายอยู่ในรูปแบบที่หลากหลาย ทั้ง Google Sheets, ไฟล์ Excel, หรือฐานข้อมูลเฉพาะของแต่ละโปรเจกต์ ทำให้เกิดความท้าทายในการค้นหา, เข้าถึง, และนำข้อมูลไปใช้ประโยชน์ต่อยอดร่วมกันโครงการ 
 {ชื่อ project} จึงถูกสร้างขึ้นเพื่อแก้ไขปัญหานี้ โดยมีเป้หมายหลักในการรวบรวมข้อมูลงานวิจัยที่แตกต่างกันจากหลายแหล่ง มาจัดเก็บไว้ในที่เดียวในรูปแบบที่พร้อมใช้งาน โดยเฉพาะอย่างยิ่งข้อมูลจากโปรเจกต์การบันทึกเสียงต่าง ๆ ทุกข้อมูลจะถูกรวมเข้าด้วยกันอย่างเป็นหมวดหมู่ ทำให้ง่ายต่อการสืบค้นและนำไปวิเคราะห์ในมุมมองที่กว้างขึ้นต่อไป
 	
-Objectivets 
+# Objectivets 
 
 สร้างต้นแบบแพลตฟอร์มศูนย์กลางสำหรับรวบรวมข้อมูลเสียงงานวิจัยจากหลายแหล่งมาเก็บในที่เดียว
 พัฒนาระบบที่สามารถจัดรูปแบบข้อมูล (Data Standardization) เพื่อให้ข้อมูลจากหลายโครงการมีมาตรฐานเดียวกันและพร้อมใช้งาน
@@ -13,7 +13,7 @@ Objectivets
 
 
 
-Data Sources
+# Data Sources
 
 N'Sound
 https://docs.google.com/spreadsheets/d/1L5WGaMN_Ox_-9_wXpjDoLxPWWqZjKcXDKEf4MP5CyHU/edit?usp=sharing
@@ -24,7 +24,7 @@ https://github.com/tonkitcstu/noise-station-demo
 Sound box
 https://drive.google.com/drive/folders/16hReCf-G9NB0tAwM1YiPDjxJkNROdYJF
 
-5V Snapshot Analysis
+# 5V Snapshot Analysis
 
 Volume	จะต้องมีการเก็บไฟล์เสียงซึ่งมีขนาดใหญ่กว่าไฟล์ 
 text ทั่วไป
@@ -38,7 +38,8 @@ Veracity  	ต้องมี data validation เช่น ตรวจสอบ
 Value         นักวิจัยสามารถใช้ข้อมูลที่รวมศูนย์ไปทำ งานวิจัยเชิง
 วิทยาศาสตร์, การอนุรักษ์ป่า, การวิเคราะห์สิ่งแวดล้อม
 , AI/ML ด้านเสียง
-Initial Planning
+
+# Initial Planning
 
 Checkpoint #1
 	Data Ingestion
@@ -111,7 +112,7 @@ Data Governance
 - Monitoring & Alerting สำหรับ data pipeline
 
 
-Suscees Criteria
+# Suscees Criteria
 
 	Data Ingestion 
 -ดึงข้อมูลจาก ทุกแหล่งที่กำหนด (N’Sound, Bird IoT, Noise Station, Noise Station 2) ได้สำเร็จอย่างน้อย 90% ของ dataset
