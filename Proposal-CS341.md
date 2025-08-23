@@ -83,7 +83,7 @@ Value         นักวิจัยสามารถใช้ข้อมู
 - รองรับการ push data จาก IoT device โดยตรงเข้าสู่ระบบ
 ### Data Storage
 - ย้าย storage ไปยัง Cloud Data Lake (เช่น AWS S3 + Glue Catalog)
-- Metadata บริหารจัดการผ่าน RDS/NoSQL + Indexing
+- Metadata บริหารจัดการผ่าน Lambda
 ### Data Tranformation
 - ทำ standardized ETL pipeline (Extract → Validate → Transform → Load)
 - รองรับ variety ของ format (CSV, Excel, JSON, WAV, MP3)
