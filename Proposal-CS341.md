@@ -55,7 +55,7 @@ Value         นักวิจัยสามารถใช้ข้อมู
 -เริ่มต้นสร้าง data schema สำหรับ metadata (เช่น Date, Device, Location, Species, Temp, Humidity ฯลฯ)
 - เขียน script ทำ Data Cleaning เบื้องต้น เช่น จัด format เวลา, ตรวจสอบค่าที่หายไป
 ### Data Serving
--ทำ dashboard prototype ง่าย ๆ (เช่น Google Data Studio หรือ Grafana)
+- ทำ dashboard prototype ง่าย ๆ (เช่น Google Data Studio หรือ Grafana)
 ### Data Governance
 - กำหนดสิทธิ์การเข้าถึง (role: researcher, admin)
 - ระบุ standard naming convention สำหรับไฟล์และmetadata
@@ -102,7 +102,7 @@ Value         นักวิจัยสามารถใช้ข้อมู
 - ระบบ Data Lake + Data Warehouse สำหรับงานวิเคราะห์ขั้นสูง
 - Backup และ Disaster Recovery ครบถ้วน
 ### Data Tranformation
--สร้าง standardized dataset ที่พร้อมสำหรับงาน ML/AI
+- สร้าง standardized dataset ที่พร้อมสำหรับงาน ML/AI
 - Data catalog พร้อม metadata documentation
 ### Data Serving
 - User portal ที่เสถียร ใช้งานจริง
@@ -115,22 +115,22 @@ Value         นักวิจัยสามารถใช้ข้อมู
 
 # Suscees Criteria
 
-	Data Ingestion 
--ดึงข้อมูลจาก ทุกแหล่งที่กำหนด (N’Sound, Bird IoT, Noise Station, Noise Station 2) ได้สำเร็จอย่างน้อย 90% ของ dataset
--รองรับทั้งข้อมูล ไฟล์เสียง และ metadata โดยไม่เกิดความเสียหายของไฟล์
+Data Ingestion 
+- ดึงข้อมูลจาก ทุกแหล่งที่กำหนด (N’Sound, Bird IoT, Noise Station, Noise Station 2) ได้สำเร็จอย่างน้อย 90% ของ dataset
+- รองรับทั้งข้อมูล ไฟล์เสียง และ metadata โดยไม่เกิดความเสียหายของไฟล์
 Data Storage
--มี ระบบเก็บข้อมูลเสียงและ metadata แบบรวมศูนย์ ที่ค้นหาได้
--Storage สามารถรองรับข้อมูลเสียง ≥ 1 TB และขยายเพิ่มได้โดยไม่กระทบระบบ
+- มี ระบบเก็บข้อมูลเสียงและ metadata แบบรวมศูนย์ ที่ค้นหาได้
+- Storage สามารถรองรับข้อมูลเสียง ≥ 1 TB และขยายเพิ่มได้โดยไม่กระทบระบบ
 Data Transformation & Standardization
--มี data schema กลาง ที่เชื่อมข้อมูลจากทุกโปรเจกต์ได้
--Validation ตรวจสอบว่า metadata field สำคัญ (เช่น Date, Device, Location) ครบ ≥ 95%
+- มี data schema กลาง ที่เชื่อมข้อมูลจากทุกโปรเจกต์ได้
+- Validation ตรวจสอบว่า metadata field สำคัญ (เช่น Date, Device, Location) ครบ ≥ 95%
 Data Serving 
--นักวิจัยสามารถค้นหาข้อมูลจาก web portal / dashboard / API ได้ภายใน ≤ 5 วินาทีต่อ query
--มีอย่างน้อย 3 งานวิจัยหรือผู้ใช้จริง ทดลองใช้ระบบและยืนยันว่าค้นหา/ดาวน์โหลดข้อมูลได้สะดวก
+- นักวิจัยสามารถค้นหาข้อมูลจาก web portal / dashboard / API ได้ภายใน ≤ 5 วินาทีต่อ query
+- มีอย่างน้อย 3 งานวิจัยหรือผู้ใช้จริง ทดลองใช้ระบบและยืนยันว่าค้นหา/ดาวน์โหลดข้อมูลได้สะดวก
 Data Governance & Reliability
--มีระบบสิทธิ์การเข้าถึง (Role-based access) ทำงานได้ครบ 100%
--ระบบมี uptime ≥ 99% ในช่วงทดสอบ
--มี audit log และ data quality check ใช้งานจริง
+- มีระบบสิทธิ์การเข้าถึง (Role-based access) ทำงานได้ครบ 100%
+- ระบบมี uptime ≥ 99% ในช่วงทดสอบ
+- มี audit log และ data quality check ใช้งานจริง
 Value / Impact
--นักวิจัยสามารถนำข้อมูลที่รวมศูนย์ไปใช้ ทำการวิเคราะห์ใหม่หรือ ML model ได้สำเร็จ อย่างน้อย 1 use case
--ลดเวลาในการค้นหาข้อมูลจากหลายโปรเจกต์ลงอย่างน้อย 50% เมื่อเทียบกับการค้นหาแบบเดิม
+- นักวิจัยสามารถนำข้อมูลที่รวมศูนย์ไปใช้ ทำการวิเคราะห์ใหม่หรือ ML model ได้สำเร็จ อย่างน้อย 1 use case
+- ลดเวลาในการค้นหาข้อมูลจากหลายโปรเจกต์ลงอย่างน้อย 50% เมื่อเทียบกับการค้นหาแบบเดิม
