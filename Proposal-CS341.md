@@ -52,7 +52,7 @@ Value         นักวิจัยสามารถใช้ข้อมู
 - เก็บ metadata ไว้ในฐานข้อมูลเบื้องต้น เช่น SQLite หรือ PostgreSQL
 - เก็บไฟล์เสียงบน Cloud Storage (เช่น S3 bucket)
 ### Data Tranformation
--เริ่มต้นสร้าง data schema สำหรับ metadata (เช่น Date, Device, Location, Species, Temp, Humidity ฯลฯ)
+- เริ่มต้นสร้าง data schema สำหรับ metadata (เช่น Date, Device, Location, Species, Temp, Humidity ฯลฯ)
 - เขียน script ทำ Data Cleaning เบื้องต้น เช่น จัด format เวลา, ตรวจสอบค่าที่หายไป
 ### Data Serving
 - ทำ dashboard prototype ง่าย ๆ (เช่น Google Data Studio หรือ Grafana)
