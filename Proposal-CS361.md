@@ -65,15 +65,18 @@ DataAPI จึงถูกสร้างขึ้นเพื่อแก้ไ
 System Architecture Design
 - ออกแบบ Cloud Architecture Diagram (AWS-based) → S3 + DynamoDB + Lambda + API Gateway
 - กำหนด Data Schema (metadata: Date, Device, Location, Species, Temp, Humidity ฯลฯ)
+
 Data Storage & Access
 - สร้าง Amazon S3 Bucket สำหรับเก็บไฟล์เสียง
 - ตั้งโครงสร้างการเก็บข้อมูล เช่น project/date/device/file.wav
 - สร้าง DynamoDB table สำหรับ metadata
+
 API Development
 - พัฒนา REST API เบื้องต้นผ่าน API Gateway + Lambda
 - Endpoint หลัก:
 -- /upload → upload metadata + save file to S3
 -- /query → query metadata จาก DynamoDB
+
 Prototype Testing
 - ทดลอง upload ไฟล์เสียง + metadata เล็ก ๆ
 - Query metadata ด้วย API
@@ -82,22 +85,27 @@ Prototype Testing
 Data Standardization
 - กำหนด Unified Metadata Schema
 - เพิ่ม Lambda function สำหรับ validate ข้อมูลก่อนบันทึก (ตรวจ field: Date, Device, Location, Species ฯลฯ)
+
 API Enhancement
 - เพิ่ม API endpoint:
 -- /search → ค้นหาตามเงื่อนไข (project, date range, location)
 -- /download → ดาวน์โหลดไฟล์เสียงจาก S3
+
 Search & Indexing
 - ใช้ Amazon OpenSearch Service (Elasticsearch) เพื่อทำ full-text search/query ที่เร็วขึ้น
+
 Access Control
 - ใช้ Amazon Cognito สำหรับจัดการ user authentication (Researcher, Admin)
 
 ### Final
 System Integration
 - เชื่อมต่อ S3 + DynamoDB + OpenSearch + API Gateway + Lambda + Amplify ครบวงจร
+
 Scalability & Performance
 - เปิดใช้ DynamoDB Global Secondary Index (GSI) สำหรับ query หลายมิติ
 - ใช้ CloudFront Caching สำหรับไฟล์เสียงที่ถูกเรียกบ่อย
 - ทำ Load Testing กับ API (เช่น JMeter)
+
 Security & Reliability
 - ใช้ IAM Roles/Policies ควบคุมการเข้าถึง
 - เปิด S3 Versioning และ DynamoDB Backup
