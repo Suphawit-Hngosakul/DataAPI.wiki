@@ -44,11 +44,11 @@ Value         นักวิจัยสามารถใช้ข้อมู
 
 # Initial Planning
 
-Checkpoint #1
-## Data Ingestion
+## Checkpoint #1
+### Data Ingestion
 - เชื่อมต่อกับแหล่งข้อมูลที่เป็น Google Sheets (N’Sound) และ Noise Station demo
 - เขียนสคริปต์เบื้องต้นเพื่อดึงไฟล์เสียง + metadata จาก Bird IoT (API)
-## Data Storage
+### Data Storage
 - เก็บ metadata ไว้ในฐานข้อมูลเบื้องต้น เช่น SQLite หรือ PostgreSQL
 - เก็บไฟล์เสียงบน Cloud Storage (เช่น S3 bucket)
 ## Data Tranformation
