@@ -115,22 +115,22 @@ Value         นักวิจัยสามารถใช้ข้อมู
 
 # Suscees Criteria
 
-Data Ingestion 
+### Data Ingestion 
 - ดึงข้อมูลจาก ทุกแหล่งที่กำหนด (N’Sound, Bird IoT, Noise Station, Noise Station 2) ได้สำเร็จอย่างน้อย 90% ของ dataset
 - รองรับทั้งข้อมูล ไฟล์เสียง และ metadata โดยไม่เกิดความเสียหายของไฟล์
-Data Storage
+### Data Storage
 - มี ระบบเก็บข้อมูลเสียงและ metadata แบบรวมศูนย์ ที่ค้นหาได้
 - Storage สามารถรองรับข้อมูลเสียง ≥ 1 TB และขยายเพิ่มได้โดยไม่กระทบระบบ
-Data Transformation & Standardization
+### Data Transformation & Standardization
 - มี data schema กลาง ที่เชื่อมข้อมูลจากทุกโปรเจกต์ได้
 - Validation ตรวจสอบว่า metadata field สำคัญ (เช่น Date, Device, Location) ครบ ≥ 95%
-Data Serving 
+### Data Serving 
 - นักวิจัยสามารถค้นหาข้อมูลจาก web portal / dashboard / API ได้ภายใน ≤ 5 วินาทีต่อ query
 - มีอย่างน้อย 3 งานวิจัยหรือผู้ใช้จริง ทดลองใช้ระบบและยืนยันว่าค้นหา/ดาวน์โหลดข้อมูลได้สะดวก
-Data Governance & Reliability
+### Data Governance & Reliability
 - มีระบบสิทธิ์การเข้าถึง (Role-based access) ทำงานได้ครบ 100%
 - ระบบมี uptime ≥ 99% ในช่วงทดสอบ
 - มี audit log และ data quality check ใช้งานจริง
-Value / Impact
+### Value / Impact
 - นักวิจัยสามารถนำข้อมูลที่รวมศูนย์ไปใช้ ทำการวิเคราะห์ใหม่หรือ ML model ได้สำเร็จ อย่างน้อย 1 use case
 - ลดเวลาในการค้นหาข้อมูลจากหลายโปรเจกต์ลงอย่างน้อย 50% เมื่อเทียบกับการค้นหาแบบเดิม
