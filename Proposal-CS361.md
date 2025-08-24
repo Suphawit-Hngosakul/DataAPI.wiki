@@ -20,7 +20,7 @@ DataAPI จึงถูกสร้างขึ้นเพื่อแก้ไ
 
 
 ## Initial Architecture Diagram
-
+![alt](https://drive.google.com/file/d/1quLaywtoj1fumlnlGM9SOhVJ38MNnZYr/view?usp=drive_link)
 
 ## Assumption & Constraints
 Assumption & Constraints:
