@@ -20,7 +20,8 @@ DataAPI จึงถูกสร้างขึ้นเพื่อแก้ไ
 
 
 ## Initial Architecture Diagram
-<img width="1152" height="731" alt="Untitled Diagram drawio (13)" src="https://github.com/user-attachments/assets/a60c4504-9925-43ba-bac3-1e2a72c07669" />
+<img width="1152" height="731" alt="Untitled Diagram drawio (14)" src="https://github.com/user-attachments/assets/801ffdd6-f460-4ab3-b1f8-60bcc1df3ea1" />
+
 
 
 ## Assumption & Constraints
