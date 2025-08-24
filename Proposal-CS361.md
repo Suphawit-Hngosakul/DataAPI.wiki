@@ -143,9 +143,6 @@ API Enhancement
 - - /search → ค้นหาตามเงื่อนไข (project, date range, location)
 - - /download → ดาวน์โหลดไฟล์เสียงจาก S3
 
-Search & Indexing
-- ใช้ Amazon OpenSearch Service (Elasticsearch) เพื่อทำ full-text search/query ที่เร็วขึ้น
-
 Access Control
 - ใช้ Amazon Cognito สำหรับจัดการ user authentication (Researcher, Admin)
 
