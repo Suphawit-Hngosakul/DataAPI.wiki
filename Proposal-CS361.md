@@ -152,7 +152,6 @@ System Integration
 
 Scalability & Performance
 - เปิดใช้ DynamoDB Global Secondary Index (GSI) สำหรับ query หลายมิติ
-- ใช้ CloudFront Caching สำหรับไฟล์เสียงที่ถูกเรียกบ่อย
 - ทำ Load Testing กับ API (เช่น JMeter)
 
 Security & Reliability
