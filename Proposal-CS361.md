@@ -126,8 +126,8 @@ Data Storage & Access
 API Development
 - พัฒนา REST API เบื้องต้นผ่าน API Gateway + Lambda
 - Endpoint หลัก:
--- /upload → upload metadata + save file to S3
--- /query → query metadata จาก DynamoDB
+- - /upload → upload metadata + save file to S3
+- - /query → query metadata จาก DynamoDB
 
 Prototype Testing
 - ทดลอง upload ไฟล์เสียง + metadata เล็ก ๆ
@@ -140,8 +140,8 @@ Data Standardization
 
 API Enhancement
 - เพิ่ม API endpoint:
--- /search → ค้นหาตามเงื่อนไข (project, date range, location)
--- /download → ดาวน์โหลดไฟล์เสียงจาก S3
+- - /search → ค้นหาตามเงื่อนไข (project, date range, location)
+- - /download → ดาวน์โหลดไฟล์เสียงจาก S3
 
 Search & Indexing
 - ใช้ Amazon OpenSearch Service (Elasticsearch) เพื่อทำ full-text search/query ที่เร็วขึ้น
