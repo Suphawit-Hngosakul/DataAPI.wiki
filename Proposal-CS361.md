@@ -20,8 +20,7 @@ DataAPI จึงถูกสร้างขึ้นเพื่อแก้ไ
 
 
 ## Initial Architecture Diagram
-<img width="1152" height="731" alt="Untitled Diagram drawio (14)" src="https://github.com/user-attachments/assets/801ffdd6-f460-4ab3-b1f8-60bcc1df3ea1" />
-
+<img width="1654" height="1169" alt="Initial Architecture Diagram" src="https://github.com/user-attachments/assets/866c0868-b719-4d93-b28e-ba5431187cdf" />
 
 
 ## Assumption & Constraints
@@ -152,7 +151,7 @@ Access Control
 
 ### Final
 System Integration
-- เชื่อมต่อ S3 + DynamoDB + OpenSearch + API Gateway + Lambda 
+- เชื่อมต่อ S3 + DynamoDB +  API Gateway + Lambda 
 
 Scalability & Performance
 - เปิดใช้ DynamoDB Global Secondary Index (GSI) สำหรับ query หลายมิติ
