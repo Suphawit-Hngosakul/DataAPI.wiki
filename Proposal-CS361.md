@@ -20,7 +20,7 @@ DataAPI จึงถูกสร้างขึ้นเพื่อแก้ไ
 
 
 ## Initial Architecture Diagram
-![alt](https://drive.google.com/file/d/1quLaywtoj1fumlnlGM9SOhVJ38MNnZYr/view?usp=sharing)
+<img width="1654" height="1169" alt="Initial Architecture Diagram" src="https://github.com/user-attachments/assets/6ef70f5b-6166-431e-9304-5b783034beaa" />
 
 ## Assumption & Constraints
 Assumption & Constraints:
@@ -55,6 +55,7 @@ C-03 ความถูกต้องของข้อมูล upload ผ่�
 ### 1.Operational Excellence
 ข้อดี
 - Auto Scaling ช่วยปรับขนาดระบบอัตโนมัติ
+
 - เมื่อเก็บข้อมูลมาสามารถปรับformatให้ถูกต้องได้ก่อนจัดเก็บ
 
 ข้อเสีย
