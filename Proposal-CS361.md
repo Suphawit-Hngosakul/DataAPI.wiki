@@ -126,8 +126,8 @@ Data Storage & Access
 API Development
 - พัฒนา REST API เบื้องต้นผ่าน API Gateway + Lambda
 - Endpoint หลัก:
-- - /upload → upload metadata + save file to S3
-- - /query → query metadata จาก DynamoDB
+ - /upload → upload metadata + save file to S3
+ - /query → query metadata จาก DynamoDB
 
 Prototype Testing
 - ทดลอง upload ไฟล์เสียง + metadata เล็ก ๆ
