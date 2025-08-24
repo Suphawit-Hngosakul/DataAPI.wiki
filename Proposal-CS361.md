@@ -151,7 +151,7 @@ Access Control
 
 ### Final
 System Integration
-- เชื่อมต่อ S3 + DynamoDB + OpenSearch + API Gateway + Lambda + Amplify ครบวงจร
+- เชื่อมต่อ S3 + DynamoDB + OpenSearch + API Gateway + Lambda 
 
 Scalability & Performance
 - เปิดใช้ DynamoDB Global Secondary Index (GSI) สำหรับ query หลายมิติ
