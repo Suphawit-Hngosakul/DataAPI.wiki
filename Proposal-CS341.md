@@ -52,7 +52,7 @@ Data Ingestion
 - เขียนสคริปต์เบื้องต้นเพื่อดึงไฟล์เสียง + metadata จาก Bird IoT (API)
 
 Data Storage
-- เก็บ metadata ไว้ในฐานข้อมูลเบื้องต้น เช่น SQLite หรือ PostgreSQL
+- เก็บ metadata ไว้ในฐานข้อมูลเบื้องต้น เช่น DynamoDB
 - เก็บไฟล์เสียงบน Cloud Storage (เช่น S3 bucket)
 
 Data Tranformation
@@ -73,7 +73,7 @@ Data Ingestion
 - ทำ pipeline กึ่งอัตโนมัติ (ใช้ Airflow หรือ cron jobs)
 
 Data Storage
-- ย้าย metadata เข้าสู่ database กลาง (เช่น PostgreSQL หรือ DynamoDB)
+- ย้าย metadata เข้าสู่ database กลาง (เช่น DynamoDB)
 - ปรับโครงสร้างการเก็บไฟล์เสียงให้เป็น folder structure ตามโครงการ/วันที่
 
 Data Tranformation
