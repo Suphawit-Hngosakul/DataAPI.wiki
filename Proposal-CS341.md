@@ -49,7 +49,6 @@ https://drive.google.com/drive/folders/16hReCf-G9NB0tAwM1YiPDjxJkNROdYJF
 ## Checkpoint #1
 
 Data Ingestion
-- เชื่อมต่อกับแหล่งข้อมูลที่เป็น Google Sheets (N’Sound) และ Noise Station demo
 - เขียนสคริปต์เบื้องต้นเพื่อดึงไฟล์เสียง + metadata จาก Bird IoT (API)
 
 Data Storage
@@ -59,6 +58,8 @@ Data Storage
 
 
 ## Checkpoint #2
+Data Ingestion
+- เชื่อมต่อกับแหล่งข้อมูลที่เป็น Google Sheets (N’Sound) และ Noise Station demo
 
 Data Tranformation
 - เขียน script ทำ Data Cleaning เบื้องต้น เช่น จัด format เวลา, ตรวจสอบค่าที่หายไป
