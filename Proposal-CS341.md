@@ -47,6 +47,7 @@ https://drive.google.com/drive/folders/16hReCf-G9NB0tAwM1YiPDjxJkNROdYJF
 # Initial Planning
 
 ## Checkpoint #1
+
 Data Ingestion
 - เชื่อมต่อกับแหล่งข้อมูลที่เป็น Google Sheets (N’Sound) และ Noise Station demo
 - เขียนสคริปต์เบื้องต้นเพื่อดึงไฟล์เสียง + metadata จาก Bird IoT (API)
@@ -54,35 +55,18 @@ Data Ingestion
 Data Storage
 - เก็บ metadata ไว้ในฐานข้อมูลเบื้องต้น เช่น RDS
 - เก็บไฟล์เสียงบน Cloud Storage (เช่น S3 bucket)
+- กํานหนดโครงสร้างการเก็บไฟล์เสียงให้เป็น folder structure ตามโครงการ/วันที่
 
-Data Tranformation
-- เริ่มต้นสร้าง data schema สำหรับ metadata (เช่น Date, Device, Location, Species, Temp, Humidity ฯลฯ)
-- เขียน script ทำ Data Cleaning เบื้องต้น เช่น จัด format เวลา, ตรวจสอบค่าที่หายไป
-
-Data Serving
-- ทำ dashboard prototype ง่าย ๆ (เช่น Google Data Studio หรือ Grafana)
-
-Data Governance
-- กำหนดสิทธิ์การเข้าถึง (role: researcher, admin)
-- ระบุ standard naming convention สำหรับไฟล์และmetadata
 
 ## Checkpoint #2
 
-Data Ingestion
-- เพิ่ม ingestion จาก Sound box 
-- ทำ pipeline กึ่งอัตโนมัติ (ใช้ Airflow หรือ cron jobs)
-
-Data Storage
-- ย้าย metadata เข้าสู่ database กลาง (เช่น RDS)
-- ปรับโครงสร้างการเก็บไฟล์เสียงให้เป็น folder structure ตามโครงการ/วันที่
-
 Data Tranformation
-- สร้าง standardized schema ที่รวมทุกProjectเข้าด้วยกัน
+- เขียน script ทำ Data Cleaning เบื้องต้น เช่น จัด format เวลา, ตรวจสอบค่าที่หายไป
 - ทำ validation rule (ไฟล์เสียงต้องเปิดได้, metadata ต้องมี field ที่จำเป็นครบ)
 
 Data Serving
 - สร้าง API เบื้องต้นเพื่อ query ข้อมูล metadata
-- ปรับปรุง dashboard ให้มี filter ตาม project, date, location
+- ทำ dashboard prototype ง่าย ๆ (เช่น Google Data Studio หรือ Grafana)
 
 Data Governance
 - กำหนด Data Retention Policy (เช่น เก็บ raw data ไว้ 5 ปี)
@@ -92,15 +76,6 @@ Data Governance
 
 Data Ingestion
 - ทำ automation เต็มรูปแบบ (เช่น ใช้ Airflow schedule + auto download)
-- รองรับการ push data จาก IoT device โดยตรงเข้าสู่ระบบ
-
-Data Storage
-- ย้าย storage ไปยัง Cloud Data Lake (เช่น AWS S3 + Glue Catalog)
-- Metadata บริหารจัดการผ่าน Lambda
-
-Data Tranformation
-- ทำ standardized ETL pipeline (Extract → Validate → Transform → Load)
-- รองรับ variety ของ format (CSV, Excel, JSON, WAV, MP3)
 
 Data Serving
 - จัดทำ portal prototype ที่นักวิจัยเข้ามาค้นหา/ดาวน์โหลดข้อมูลเองได้
