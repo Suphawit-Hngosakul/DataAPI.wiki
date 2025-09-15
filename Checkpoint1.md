@@ -1,5 +1,8 @@
 ## Workflow
 
+<img width="1014" height="611" alt="แบบแผนที่ยังไม่ได้ตั้งชื่อ drawio (1)" src="https://github.com/user-attachments/assets/4faa02fa-e2e9-41ab-9ca1-62095ebe7ac0" />
+
+
 
 ## EDA
 - ข้อมูลบาง field ของ Bird IoT มีค่าเป็น 0 เช่น อุณหภูมิ, ความชื้นหรือแสง
