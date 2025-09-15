@@ -59,7 +59,7 @@ Data Storage
 
 ## Checkpoint #2
 Data Ingestion
-- เชื่อมต่อกับแหล่งข้อมูลที่เป็น Google Sheets (N’Sound) และ Noise Station demo
+- เชื่อมต่อกับแหล่งข้อมูลของ Sound box และ Noise Station 
 
 Data Tranformation
 - เขียน script ทำ Data Cleaning เบื้องต้น เช่น จัด format เวลา, ตรวจสอบค่าที่หายไป
@@ -76,6 +76,7 @@ Data Governance
 ## Checkpoint #3
 
 Data Ingestion
+- เชื่อมต่อกับแหล่งข้อมลของ N'Sound
 - ทำ automation เต็มรูปแบบ (เช่น ใช้ Airflow schedule + auto download)
 
 Data Serving
