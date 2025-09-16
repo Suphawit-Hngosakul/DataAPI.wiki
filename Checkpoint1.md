@@ -1,7 +1,7 @@
 ## Workflow
 <img width="1041" height="611" alt="แบบแผนที่ยังไม่ได้ตั้งชื่อ drawio (4)" src="https://github.com/user-attachments/assets/f34c085f-345e-4637-9e20-633ff133034c" />
 
-ผู้ใช้จะอัปโปลดข้อมูล ซึ่งจะไปยัง Randing Zone บน S3 จากนั้นจะทริกเกอร์ให้ lambda ตัวแรกทำการจัดเก็บข้อมูลให้ถูกจากนั้น lambda ตัวที่สองจะทำการ transform ข้อมูลให้เหมาะกับ Frost Server เพื่อบันทึกลง RDS
+ผู้ใช้จะอัปโปลดข้อมูล ซึ่งจะไปยัง Landing Zone บน S3 จากนั้นจะทริกเกอร์ให้ lambda ตัวแรกทำการจัดเก็บข้อมูลให้ถูกจากนั้น lambda ตัวที่สองจะทำการ transform ข้อมูลให้เหมาะกับ Frost Server เพื่อบันทึกลง RDS
 
 
 
