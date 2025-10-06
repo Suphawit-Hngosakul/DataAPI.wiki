@@ -26,6 +26,13 @@
 
 <img width="1241" height="891" alt="DataAPI drawio (1)" src="https://github.com/user-attachments/assets/059e057f-1914-4410-9fd1-bf3e6567a6eb" />
 
+- ทำการ Login/Register ผ่าน Cognito และรับ Token มาเก็บไว้
+- ใช้ Token ในการยืนยันอีกครั้ง ผ่าน API Gateway ว่าเป็นใคร
+- ใช้ Lambda Query เพื่อเลือก Project หรือ ประเภทที่เราต้องการ
+- ใช้ Lambda New Project เพื่อทำการสร้าง Project ขึ้นมาใหม่ได้
+- ใช้ Lambda Upload ในการส่ง Data ไปยัง Database
+- ใช้ Lambda Pull Data ในการดึง ข้อมูลมาจาก Database ของProject ที่ต้องการ
+ 
 ## **Assumption & Constraints**
 
 ### Assumption
