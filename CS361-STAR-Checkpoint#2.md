@@ -6,12 +6,19 @@
 
 ## Task
 1.ลองทดสอบ Cognito ก่อนมาใช้งานจริง
+
 2.ปรับปรุง Frost-Server ให้เหมาะสมกับการใช้งาน
+
 3.การปรับปรุงให้ Frost-Server สามารถรับค่าจาก Sensor ได้
+
 4.คิด Schema ของ Geo Server เพื่อนำมาใช้ 
+
 5.การ Deploy Geo Server ไปยัง AWS
+
 6.ปรับ Geo Server ให้สามารถรับข้อมูลได้
+
 7.ดึงข้อมูลออกมาจาก Frost-server และ Geo Server
+
 
 ## Action
 ปรับแก้ FROST-Server ให้ใช้สําหรับอุปกรณ์เซนเซอร์ ตามหลัก OGC Sensor Things โดยใช้ MQTT PORT:1883 ของ FROST-Server เป็นเส้นทางในการรับข้อมูล
