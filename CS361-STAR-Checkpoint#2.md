@@ -1,7 +1,8 @@
 <img width="1270" height="1431" alt="DataAPI drawio (4)" src="https://github.com/user-attachments/assets/ce2d8a92-6879-44b5-add2-0057dd907613" />
 
 
-## Situation                                                                                                                                                                                                                                          ทางฝั่ง Cognito ได้มีการสร้างหน้าLog-inในการเข้าใช้ ซึ่งจะเข้าได้เฉพาะสมาชิกในโปรเจค และ ในcheckpoint1 เราได้มีการใช้ Forest-Server ผิดวัตถุประสงค์ คือ ไม่ได้ใช้ตามหลัก Geoserver sensor thing  จึงได้มีการมาใช้Forest-Server ร่วมกับ Geoserver ซึ่งมีความยืดหยุ่นในการเก็บข้อมูลมากกว่า เพราะเก็บได้ทั้งข้อมูลทั่วไป และข้อมูลบนอุปกรณ์IOT
+## Situation
+ทางฝั่ง Cognito ได้มีการสร้างหน้าLog-inในการเข้าใช้ ซึ่งจะเข้าได้เฉพาะสมาชิกในโปรเจค และ ในcheckpoint1 เราได้มีการใช้ Forest-Server ผิดวัตถุประสงค์ คือ ไม่ได้ใช้ตามหลัก Geoserver sensor thing  จึงได้มีการมาใช้Forest-Server ร่วมกับ Geoserver ซึ่งมีความยืดหยุ่นในการเก็บข้อมูลมากกว่า เพราะเก็บได้ทั้งข้อมูลทั่วไป และข้อมูลบนอุปกรณ์IOT
 
 ## Task
 1.ลองทดสอบ Cognito ก่อนมาใช้งานจริง
