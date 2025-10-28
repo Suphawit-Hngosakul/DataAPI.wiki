@@ -1,5 +1,5 @@
 <img width="1270" height="1431" alt="DataAPI drawio (4)" src="https://github.com/user-attachments/assets/ce2d8a92-6879-44b5-add2-0057dd907613" />
-อธืบาย
+อธิบาย
 1.Developer ทำการ Push image Docker ของตัว FROST-SERVER และ Geo-Server จาก เครื่องของ Developer ไปยัง ECR AWS เพื่อเก็บ image Docker
 
 2.สร้าง ECS ให้ใช้ ECR ที่ ใส่ไว้ และทำการ Deploy เป็น Fargate และใช้ให้อ่าน .env ที่เก็บไว้ใน S3
