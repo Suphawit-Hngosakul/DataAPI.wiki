@@ -9,7 +9,6 @@
 
 4. สร้าง Lambda Query ข้อมูลจาก FROST-SERVER, และ Lambda Query/Update ของ Geo-Server
 
-***
 5. สร้าง API Gateway เพื่อให้เรียกใช้ API ได้
 
 ## Situation
