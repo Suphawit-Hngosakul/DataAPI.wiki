@@ -1,14 +1,16 @@
 <img width="1270" height="1431" alt="DataAPI drawio (4)" src="https://github.com/user-attachments/assets/ce2d8a92-6879-44b5-add2-0057dd907613" />
 อธิบาย
-1.Developer ทำการ Push image Docker ของตัว FROST-SERVER และ Geo-Server จาก เครื่องของ Developer ไปยัง ECR AWS เพื่อเก็บ image Docker
 
-2.สร้าง ECS ให้ใช้ ECR ที่ ใส่ไว้ และทำการ Deploy เป็น Fargate และใช้ให้อ่าน .env ที่เก็บไว้ใน S3
+1. Developer ทำการ Push image Docker ของตัว FROST-SERVER และ Geo-Server จาก เครื่องของ Developer ไปยัง ECR AWS เพื่อเก็บ image Docker
 
-3.FROST-SERVER เปิด PORT:1883 คือ MQTT เพื่อรับค่าจาก Sensor
+2. สร้าง ECS ให้ใช้ ECR ที่ ใส่ไว้ และทำการ Deploy เป็น Fargate และใช้ให้อ่าน .env ที่เก็บไว้ใน S3
 
-4.สร้าง Lambda Query ข้อมูลจาก FROST-SERVER, และ Lambda Query/Update ของ Geo-Server
+3. FROST-SERVER เปิด PORT:1883 คือ MQTT เพื่อรับค่าจาก Sensor
 
-5.สร้าง API Gateway เพื่อให้เรียกใช้ API ได้
+4. สร้าง Lambda Query ข้อมูลจาก FROST-SERVER, และ Lambda Query/Update ของ Geo-Server
+
+***
+5. สร้าง API Gateway เพื่อให้เรียกใช้ API ได้
 
 ## Situation
 ทางฝั่ง Cognito ได้มีการสร้างหน้าLog-inในการเข้าใช้ ซึ่งจะเข้าได้เฉพาะสมาชิกในโปรเจค และ ในcheckpoint1 เราได้มีการใช้ Forest-Server ผิดวัตถุประสงค์ คือ ไม่ได้ใช้ตามหลัก Geoserver sensor thing  จึงได้มีการมาใช้Forest-Server ร่วมกับ Geoserver ซึ่งมีความยืดหยุ่นในการเก็บข้อมูลมากกว่า เพราะเก็บได้ทั้งข้อมูลทั่วไป และข้อมูลบนอุปกรณ์IOT
