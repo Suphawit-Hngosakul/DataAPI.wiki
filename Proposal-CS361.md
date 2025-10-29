@@ -23,8 +23,7 @@
 - สามารถสมัครเข้าใช้ เพื่อดู Data หรือ นำ Data บางส่วนที่เปิดเผยไปใช้ได้
 
 ## **Initial Architecture Diagram**
-
-<img width="1241" height="891" alt="DataAPI drawio (1)" src="https://github.com/user-attachments/assets/059e057f-1914-4410-9fd1-bf3e6567a6eb" />
+<img width="1270" height="1431" alt="DataAPI" src="https://github.com/user-attachments/assets/fda71892-8533-4e95-8180-bf0d6cd12596" />
 
 - ทำการ Login/Register ผ่าน Cognito และรับ Token มาเก็บไว้
 - ใช้ Token ในการยืนยันอีกครั้ง ผ่าน API Gateway ว่าเป็นใคร
