@@ -25,12 +25,11 @@
 ## **Initial Architecture Diagram**
 <img width="1270" height="1431" alt="DataAPI" src="https://github.com/user-attachments/assets/fda71892-8533-4e95-8180-bf0d6cd12596" />
 
-- ทำการ Login/Register ผ่าน Cognito และรับ Token มาเก็บไว้
-- ใช้ Token ในการยืนยันอีกครั้ง ผ่าน API Gateway ว่าเป็นใคร
-- ใช้ Lambda Query เพื่อเลือก Project หรือ ประเภทที่เราต้องการ
-- ใช้ Lambda New Project เพื่อทำการสร้าง Project ขึ้นมาใหม่ได้
-- ใช้ Lambda Upload ในการส่ง Data ไปยัง Database
-- ใช้ Lambda Pull Data ในการดึง ข้อมูลมาจาก Database ของProject ที่ต้องการ
+ 1. Developer ทำการ Push image Docker ของตัว FROST-SERVER และ Geo-Server จาก เครื่องของ Developer ไปยัง ECR AWS เพื่อเก็บ image Docker
+ 2. สร้าง ECS ให้ใช้ ECR ที่ ใส่ไว้ และทำการ Deploy เป็น Fargate และใช้ให้อ่าน .env ที่เก็บไว้ใน S3
+ 3. FROST-SERVER เปิด PORT:1883 คือ MQTT เพื่อรับค่าจาก Sensor
+ 4. สร้าง Lambda Query ข้อมูลจาก FROST-SERVER, และ Lambda Query/Update ของ Geo-Server
+ 5. สร้าง API Gateway เพื่อให้เรียกใช้ API ได้
  
 ## **Assumption & Constraints**
 
