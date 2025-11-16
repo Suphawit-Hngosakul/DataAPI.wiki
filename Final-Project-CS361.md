@@ -1,4 +1,4 @@
-<img width="1290" height="1561" alt="DataAPI drawio (5)" src="https://github.com/user-attachments/assets/37640e17-d86d-4cfd-8e59-1fe34802f68e" />
+<img width="1385" height="1561" alt="DataAPI drawio (6)" src="https://github.com/user-attachments/assets/19b9a642-f217-4f06-b8fc-614b971141b5" />
 
 ### อธิบาย Architecture Diagrams
 
