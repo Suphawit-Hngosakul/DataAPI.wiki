@@ -17,10 +17,14 @@
 
 ## Task
 1. สร้าง Lambda Function สำหรับ CreateThings เพื่อให้ User สามารถ เพิ่ม Things(Device) ได้ง่ายผ่านหน้า Web
-2. สร้าง หน้า Frontend สำหรับระบบ (หน้า CreateThings, หน้า Geoserver, หน้า CreateDataset, หน้า CreateLayer)
-3. สร้าง Cognito ใช้ในการ authentication User และเพิ่มความปลอดภัยให้แก่หน้า Web
+2. สร้าง Cognito ใช้ในการ authentication User และเพิ่มความปลอดภัยให้แก่หน้า Web
+3. สร้าง หน้า Frontend สำหรับระบบ (หน้า CreateThings, หน้า Geoserver, หน้า CreateDataset, หน้า CreateLayer)
 4. สร้าง Lambda Function สำหรับ N' Sound (จำลองอีกระบบที่ต้องการมาใช้)
 5. สร้าง RDS สำหรับ เก็บข้อมูล N' Sound (จำลองอีกระบบที่ต้องการมาใช้)
 6. ทดสอบการใช้งาน ระบบ
 
 ## Action
+* Lambda Function สำหรับ CreateThings เพื่อให้ User สามารถ เพิ่ม Things(Device) ได้ง่ายผ่านหน้า Web โดยสร้างสร้าง Lambda เพิ่มขึ้นมา ใส่ endpoint ของ FROST_Server ไปเพื่อให้ Lambda สามารถเชื่อมต่อได้ และ ใช้ Node.js
+* สร้าง Cognito ใช้ในการ authentication User และเพิ่มความปลอดภัยให้แก่หน้า Web โดยสร้าง User Pool และ User Client จากนั้นเชื่อมต่อกับ API Gateway ให้แนบ Token มาด้วย และการนำ AuthProvider มาคลุมระบบ Frontend เพื่อเพิ่มความปลอดภัยคือ หากไม่ได้login จะไม่สามาระเข้าระบบได้ ไม่สามารถเรียกใช้ API ได้
+* สร้างหน้า Frontend ของระบบ โดยมีการนำ Cognito มาปรับใช้ มีการส่งค่า Token แนบไปด้วย เมื่อเรียก API และสร้างหน้า หน้า CreateThings, หน้า Geoserver, หน้า CreateDataset, หน้า CreateLayer ขึ้นมา มีการส่ง user_id เข้าไปด้วย ที่ได้จาก Cognito เพื่อให้สามารถระบุตัวตนได้ว่าใครคนสร้าง
+* การทดสอบของระบบจะทำโดยการทดสอบการทำงานตั้งแต่ต้นและ Flow ตามการทำงานของระบบ
