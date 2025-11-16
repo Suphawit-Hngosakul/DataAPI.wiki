@@ -54,3 +54,5 @@
 | ทดสอบ CreateLayer ผ่านหน้า Web  | สามารถสร้างLayerได้  |
 | ทดสอบ QueryDataของ Geoserver  | สามารถดึงข้อมูลของ Dataset ได้  |
 | ทดสอบ Line ChatBot N' Sound  | -  |
+
+ผลที่ได้คือ ระบบมีการยืนยันตัวตนด้วย Cognito และมีการป้องกันหน้า Web ให้มีความปลอดภัยยิ่งขึ้น จากการส่ง Token ยืนยัน ในส่วนของ Sensor(FROST-Server) สามารถสร้าง Things(Device) และดูข้อมูลได้ 
