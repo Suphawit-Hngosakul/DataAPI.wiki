@@ -40,3 +40,17 @@
 | ทดสอบ CreateLayer ผ่านหน้า Web  | -  |
 | ทดสอบ QueryDataของ Geoserver  | -  |
 | ทดสอบ Line ChatBot N' Sound  | -  |
+
+
+## Result
+| การทดสอบ  | ผลการทดสอบ |
+| ------------- | ------------- |
+| การเข้าสู่ระบบ Login ด้วย Cognito  | ระบบสามารถ Login ผ่าน Cognito ได้ปกติ  |
+| การเข้าหน้า Web หาก Login แล้ว  | เมื่อ Login แล้วสามารถเข้าใช้งานหน้า Web ได้ปกติ  |
+| การเข้าหน้า Web หากยังไม่ Login   | ไม่สามารถเข้าหน้า Web หลักได้ และจะเด้งมาหน้า Login  |
+| ทดสอบ CreateThing ผ่านหน้า Web  | สามารถสร้างThing ได้  |
+| ทดสอบ QueryDataของ Sensor  | สามารถดึงข้อมูลของ Sensor ที่บุลคลนั้นสร้างได้ และดูข้อมูลแบบ RealTime (Timeseries) ได้  |
+| ทดสอบ CreateDataset ผ่านหน้า Web  | สามารถสร้างDatasetได้  |
+| ทดสอบ CreateLayer ผ่านหน้า Web  | สามารถสร้างLayerได้  |
+| ทดสอบ QueryDataของ Geoserver  | สามารถดึงข้อมูลของ Dataset ได้  |
+| ทดสอบ Line ChatBot N' Sound  | -  |
