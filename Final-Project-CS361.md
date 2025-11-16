@@ -16,5 +16,10 @@
 ปัญหาหลักที่พบคือ ระบบโดยรวมใกล้จะเสร็จแล้ว แต่ยังไม่สามารถระบบตัวผู้ใช้ได้ ว่าคนที่สร้างนั้น user_id ใด จึงไม่สามารถที่จะบันทึกไปยัง Geoserver และ ระบุตัวตนใน FROST-Server ได้ จึงได้มีการนำ Cognito มาปรับปรุงใช้กับระบบในการ authentication User และเพิ่มความปลอดภัยให้กับระบบอีกด้วย
 
 ## Task
-
+1. สร้าง Lambda Function สำหรับ CreateThings เพื่อให้ User สามารถ เพิ่ม Things(Device) ได้ง่ายผ่านหน้า Web
+2. สร้าง หน้า Frontend สำหรับระบบ (หน้า CreateThings, หน้า Geoserver, หน้า CreateDataset, หน้า CreateLayer)
+3. สร้าง Cognito ใช้ในการ authentication User และเพิ่มความปลอดภัยให้แก่หน้า Web
+4. สร้าง Lambda Function สำหรับ N' Sound (จำลองอีกระบบที่ต้องการมาใช้)
+5. สร้าง RDS สำหรับ เก็บข้อมูล N' Sound (จำลองอีกระบบที่ต้องการมาใช้)
+6. ทดสอบการใช้งาน ระบบ
 
