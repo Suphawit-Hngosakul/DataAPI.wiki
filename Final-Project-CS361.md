@@ -8,3 +8,13 @@
 4. ระบบ Geoserver มี Lambda ทั้งหมด 7Function ได้แก่ createDataset, createLayer, getDatasets, getFeatures, getLayersByDatasetID, insertFeatures, processCloudwatchLogs การใช้งาน เชื่อมต่อกับทาง Frontend ในการสร้าง
 5. สามารถดึงข้อมูลจาก Database ของ Project ที่ต้องการ Pull ไปยัง Geoserver ได้
 
+## Situation
+* ระบบ FROST-Server มีการทำงานได้ จากการส่งข้อมูลจาก Sensor ผ่าน MQTT และสามารถดู ข้อมูลSensor ผ่าน หน้า Web ได้ ข้อมูลที่แสดงจะเป็นข้อมูลแบบ RealTime (Timeseries) แต่การจะเพิ่ม Things(Device)ใหม่นั้น จะต้องเข้าไปยัง FROST-Server โดยตรง ยังไม่สามารถสร้างได้ผ่านหน้า Web และยังไม่สามารถ ดูตาม User_id ได้
+* ระบบ Geoserver ใช้ในการเก็บข้อมูลทั่วไปนอกเหนือจาก Sensor มีระบบ สร้าง Dataset, Layer, การดึงค่า Datasetและ Layer แสดงได้ แต่ยังไม่มีหน้า Web และยังไม่สามารถบันทึกและตรวจสอบ User_id ได้ อีกทั้ง ยังไม่สามารถ Pull Dataจาก Project ที่ต้องการมาใช้งานได้
+* ระบบ N' Sound ปัญหาที่พบในการหน้านี้ เนื่องจากระบบเก่า ไม่สามารถใช้งานได้ จึงมีการนำระบบกลับมา ปรับปรุงให้กลับมาใช้งานได้อีกครั้ง
+
+ปัญหาหลักที่พบคือ ระบบโดยรวมใกล้จะเสร็จแล้ว แต่ยังไม่สามารถระบบตัวผู้ใช้ได้ ว่าคนที่สร้างนั้น user_id ใด จึงไม่สามารถที่จะบันทึกไปยัง Geoserver และ ระบุตัวตนใน FROST-Server ได้ จึงได้มีการนำ Cognito มาปรับปรุงใช้กับระบบในการ authentication User และเพิ่มความปลอดภัยให้กับระบบอีกด้วย
+
+## Task
+
+
