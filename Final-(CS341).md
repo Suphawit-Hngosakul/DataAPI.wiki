@@ -20,7 +20,7 @@
 4. GeoServer บันทึกข้อมูลลง RDS
 
  เหตุผลของการออกแบบ
-* ECS Fargate ไม่ต้องดูแลเซิร์ฟเวอร์ ลดภาระการบริหาร
+* ECS Fargate ไม่ต้องดูแลเซิร์ฟเวอร์ ลดภาระการ manage
 * GeoServer รองรับมาตรฐาน OGC (WMS, WFS, WCS)
 * GeoServer เหมาะสำหรับข้อมูล geospatial layers
 
